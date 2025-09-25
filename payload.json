@@ -1,0 +1,19 @@
+{
+  "messages": [
+    {
+      "content": "what is the weather in shenzhen",
+      "role": "user",
+      "name": "user"
+    },
+    {
+      "content": "Today (2025-09-25) in Shenzhen (Asia/Shanghai): slight rain showers. High 32.8, low 26.5. Precipitation about 0.5 mm, max wind ~11.9 km/h.\n\nNext day (2025-09-26): overcast. High 33.5 low 27.3, no precipitation expected, max wind ~14.2 km/h.\n\nAdvice: bring an umbrella for today's showers and expect warm, humid conditions. Want an hourly forecast or weather for a specific district in Shenzhen?",
+      "role": "assistant",
+      "name": "assistant"
+    },
+    {
+      "content": "what is the weather in shenzhen nanshan comtech? Latitude: 22.5010 Longitude: 113.9047",
+      "role": "user",
+      "name": "user"
+    }
+  ]
+}

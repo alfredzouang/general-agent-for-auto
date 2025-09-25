@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.swp
+*.tmp
+*.log
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Git
+.git/
+.gitignore
+
+# IDE
+.vscode/
+*.code-workspace
+
+# Data & caches
+.cache/
+.cache.sqlite
+logs/
+*.sqlite
+
+# OS
+.DS_Store
+
+# Tests and local configs
+.env

@@ -1,0 +1,21 @@
+replicaCount: 1
+
+image:
+  repository: tradingaz.azurecr.io/general-agent
+  tag: latest
+  pullPolicy: IfNotPresent
+
+service:
+  type: LoadBalancer
+  port: 80
+  targetPort: 8000
+
+# Names of externalized Kubernetes resources created by the deployment script
+configMapName: general-agent-config
+secretName: general-agent-secret
+
+resources: {}
+nodeSelector: {}
+tolerations: []
+affinity: {}
+imagePullSecrets: []

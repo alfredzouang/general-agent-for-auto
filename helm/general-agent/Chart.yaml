@@ -1,0 +1,6 @@
+apiVersion: v2
+name: general-agent
+description: Helm chart to deploy the General Agent FastAPI service
+type: application
+version: 0.1.0
+appVersion: "0.1.0"

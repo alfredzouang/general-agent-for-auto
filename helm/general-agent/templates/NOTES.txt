@@ -1,0 +1,21 @@
+General Agent deployed with Helm
+
+1. Check Pod status:
+   kubectl get pods -n {{ .Release.Namespace }} -l app.kubernetes.io/instance={{ .Release.Name }}
+
+2. Service details (LoadBalancer):
+   kubectl get svc {{ include "general-agent.fullname" . }} -n {{ .Release.Namespace }}
+
+3. Get external IP/hostname:
+   # Some clusters provide .ip, others .hostname
+   kubectl get svc {{ include "general-agent.fullname" . }} -n {{ .Release.Namespace }} -o jsonpath='{.status.loadBalancer.ingress[0].ip}'
+   kubectl get svc {{ include "general-agent.fullname" . }} -n {{ .Release.Namespace }} -o jsonpath='{.status.loadBalancer.ingress[0].hostname}'
+
+4. Access the API:
+   http://<EXTERNAL_IP_OR_HOST>:{{ .Values.service.port }}/
+   http://<EXTERNAL_IP_OR_HOST>:{{ .Values.service.port }}/docs
+
+Environment configuration:
+- Non-sensitive values are provided via ConfigMap: {{ .Values.configMapName }}
+- Sensitive values (keys, tokens, passwords) are provided via Secret: {{ .Values.secretName }}
+Both are mounted via envFrom in the Deployment.
